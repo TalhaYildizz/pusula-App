@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "436674147696",
+    "firebase_url": "https://pusula-db-50aaa-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "pusula-db-50aaa",
+    "storage_bucket": "pusula-db-50aaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436674147696:android:7278dec072541ad08c8bb5",
+        "android_client_info": {
+          "package_name": "com.example.pusula_fixed_last"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwEmYadw1A7YR94cOAmTqr6zFUarRsAAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+} 
